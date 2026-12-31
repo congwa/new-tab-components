@@ -475,6 +475,7 @@ function handleBlur(e) {
   if (isNaN(value) || value < 0) {
     e.target.value = '0.00'
     baseAmount = 0
+    updateOtherValues(e.target)
   } else {
     e.target.value = formatAmount(value)
   }
